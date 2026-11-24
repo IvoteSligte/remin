@@ -980,9 +980,9 @@ name = "duvet"
 version = "0.1.0"
 dependencies = [
  "fps_ticker",
- "log",
  "nvenc",
  "thiserror 2.0.21",
+ "tracing",
  "windows",
  "windows-capture",
 ]
@@ -2062,10 +2062,11 @@ dependencies = [
 
 [[package]]
 name = "nvenc"
-version = "0.1.1"
-source = "git+https://github.com/IvoteSligte/nvenc.git#8f6722717680776fcd0390ee90f609ecbd2511ab"
+version = "0.1.3"
+source = "git+https://github.com/IvoteSligte/nvenc.git#66263342855df8ad0e00eb196a8967a9ee8049f8"
 dependencies = [
  "bitfields",
+ "bitflags 2.13.1",
  "libloading",
  "windows",
 ]
