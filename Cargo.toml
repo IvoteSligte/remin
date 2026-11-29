@@ -31,6 +31,7 @@ fps_ticker = { git = "https://github.com/IvoteSligte/fps_ticker.git", version = 
 cpal = { path = "../cpal", features = ["pipewire", "realtime-dbus"] }
 
 [target.'cfg(target_os = "windows")'.dependencies]
+# TODO: try disabling asio, since the asio-sys crate's compilation success seems random
 cpal = { path = "../cpal", features = ["asio"] }
 
 [patch.crates-io]
