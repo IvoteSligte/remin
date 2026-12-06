@@ -12,7 +12,7 @@ const MB_BITS: u32 = 8 << 20;
 // TODO: automatic resolution downscaling and frame rate reduction according to the client's monitor
 pub(crate) const FRAME_RATE: u32 = 60;
 pub(crate) const DIMENSIONS: (u32, u32) = (1920, 1080);
-pub(crate) const BITRATE: u32 = MB_BITS / 2;
+pub(crate) const BITRATE: u32 = 2 * MB_BITS;
 
 pub(crate) fn send_nal_units(
     connection: &mut UnreliableSender,

@@ -2062,8 +2062,8 @@ dependencies = [
 
 [[package]]
 name = "nvenc"
-version = "0.2.2"
-source = "git+https://github.com/IvoteSligte/nvenc.git#2271ea25119c00ddf6e3b6a8c35e0021f31efcd6"
+version = "0.2.3"
+source = "git+https://github.com/IvoteSligte/nvenc.git#9119d0b23321ff6cfe8c176b4999bec30c4c70f5"
 dependencies = [
  "bitfields",
  "bitflags 2.13.1",
